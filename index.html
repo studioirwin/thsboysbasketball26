@@ -174,9 +174,6 @@ footer{text-align:center;font-size:13px;opacity:.55;padding-bottom:max(28px,env(
       <p class="label">Before the shoot</p>
       <a class="btn" href="${ready ? esc(t.url) : "#"}" rel="noopener">Purchase AdvancePay credit</a>
       <a class="btn" href="${ready ? esc(sms(t.code)) : "#"}">Stay connected via text</a>
-      <p class="alt">${ready
-        ? `Text <b>${esc(t.code)}</b> to <b>${SMS_NUMBER}</b> for access and ongoing alerts, or visit <a href="${esc(t.url)}">${esc(t.url.replace(/^https?:\/\//,""))}</a>`
-        : `Access code coming soon`}</p>
     </article>`;
   }).join("");
 }
