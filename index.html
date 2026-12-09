@@ -13,7 +13,7 @@
 <style>
 /* VOICE occasion: a team media day poster parents open from a text
    IDEA built straight from Jake's mockups, mobile first
-   PICTURE the hero portrait with logo above and Jake's '26 MEDIA DAY SVG lockup over its fade
+   PICTURE no photo: logo, then Jake's '26 MEDIA DAY SVG lockup large under a faint orange spotlight
    COLOUR black ground, Studio Irwin orange #EB4D13, sage cream #D1D8B6
    TYPE outlined Druk SVG headings from Jake, Big Shoulders Display 900 fallback + Inter
    LAYOUT one centred column on phones; three team cards across from 900px */
@@ -25,13 +25,13 @@ a{color:inherit}
 .wrap{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 @media(min-width:900px){.wrap{padding-left:50px;padding-right:50px}}
 
-.hero{text-align:center;position:relative}
-.logo{display:block;width:min(365px,100%);margin:24px auto 0;position:relative;z-index:2}
+.hero{text-align:center;position:relative;padding-bottom:8px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 55% 42% at 50% 46%,rgba(235,77,19,.17),transparent 72%);pointer-events:none}
+.logo{display:block;width:min(365px,100%);margin:40px auto 0;position:relative;z-index:2}
 .logo svg{width:100%;height:auto;display:block}
-.photo{display:block;width:min(620px,100%);height:auto;aspect-ratio:1200/1220;margin:-28px auto 0;object-fit:cover;position:relative;z-index:1}
-.lockup{position:relative;z-index:3;width:min(540px,100%);margin:-24% auto 0;line-height:0}
+.lockup{position:relative;z-index:3;width:min(540px,100%);margin:88px auto 0;line-height:0}
 .lockup svg{display:block;width:100%;height:auto}
-@media(min-width:660px){.lockup{margin-top:-150px}}
+@media(min-width:660px){.lockup{margin-top:140px}}
 .intro{position:relative;z-index:3;max-width:720px;margin:26px auto 0;font-size:17px;line-height:1.3;text-align:center}
 
 .btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border-radius:999px;font:700 14px/1.2 Inter,sans-serif;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;text-align:center;transition:background .15s,color .15s,transform .1s}
@@ -44,7 +44,7 @@ a{color:inherit}
 
 h2{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;text-transform:uppercase;font-size:34px;line-height:30px;letter-spacing:-.02em;text-align:center;margin:0 0 26px;color:var(--ink)}
 h2 svg,.card h3 svg{display:block;margin:0 auto;height:auto;max-width:100%}
-.schedules{padding-block:72px 0;scroll-margin-top:12px}
+.schedules{padding-block:clamp(120px,14vw,170px) 0;scroll-margin-top:12px}
 .cards{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:900px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}}
 .card{background:var(--orange);color:var(--card-ink);border-radius:32px;padding:40px 20px 20px;text-align:center;display:flex;flex-direction:column}
@@ -60,7 +60,7 @@ h2 svg,.card h3 svg{display:block;margin:0 auto;height:auto;max-width:100%}
 .card .alt a{font-weight:600;overflow-wrap:anywhere}
 .card.soon .btn{opacity:.45;pointer-events:none}
 
-.help{padding-block:72px 80px;text-align:center}
+.help{padding-block:clamp(120px,14vw,170px) clamp(96px,10vw,140px);text-align:center}
 .help h2{margin-bottom:20px}
 .duo{display:grid;grid-template-columns:minmax(0,1fr);gap:56px}
 @media(min-width:900px){.duo{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}}
@@ -86,7 +86,6 @@ footer{text-align:center;font-size:13px;opacity:.55;padding-bottom:max(28px,env(
 <path d="M119.085 49.6489H111.231V79.1493H119.085V49.6489Z" fill="#EB4D13"/>
 </svg>
   </a>
-  <img class="photo" src="hero.jpg" alt="Basketball player portrait looking up, lit against a black background" width="1200" height="1220">
   <h1 class="lockup"><svg width="540" height="144" role="img" aria-label="2026 Media Day" viewBox="0 0 540 144" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M509.841 143.236V99.2745L497.538 31.6074H516.443L519.744 70.1671L523.045 31.6074H539.999L528.746 99.2745V143.236H509.841Z" fill="#D1D8B6"/>
 <path d="M484.16 106.776L481.909 64.3157L479.659 106.776H484.16ZM486.11 143.236L485.06 123.13H478.608L477.558 143.236H461.204L470.506 31.6074H494.512L504.565 143.236H486.11Z" fill="#D1D8B6"/>
